@@ -1,0 +1,17 @@
+.env
+__pycache__/*
+*.pyc
+*.pyo
+*.pyd
+*.log
+.DS_Store
+.idea/*
+*.db
+.adk/*
+.venv/*
+.vscode/*
+dist/*
+build/*
+*.egg-info/*
+*.egg
+Stock Analysis tool 1 1.pdf
